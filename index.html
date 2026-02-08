@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nick Generator - Gerador de nomes para jogos.">
+    <title>Nick Generator | Nomes Épicos para Gamers</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-gamepad"></i> NickGen
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#gerador">Gerador</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+            </ul>
+            <div class="menu-toggle"><i class="fa-solid fa-bars"></i></div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="gerador">
+            <h1 class="hero-title">Identidade Gamer Definida.</h1>
+            <p class="hero-subtitle">Gere seu próximo nick lendário em segundos.</p>
+
+            <div class="generator-card">
+                <div class="result-area">
+                    <input type="text" id="nick-output" value="PlayerOne" readonly>
+                    <button class="copy-btn" onclick="copyToClipboard()" title="Copiar">
+                        <i class="fa-regular fa-copy"></i>
+                    </button>
+                </div>
+
+                <div class="controls">
+                    <div class="control-group">
+                        <label for="style"><i class="fa-solid fa-hat-wizard"></i> Estilo</label>
+                        <select id="style">
+                            <option value="epic">Épico / RPG</option>
+                            <option value="dark">Sombrio / FPS</option>
+                            <option value="funny">Engraçado / Troll</option>
+                            <option value="futuristic">Futurista / Sci-Fi</option>
+                            <option value="simple">Simples / Clean</option>
+                        </select>
+                    </div>
+
+                    <div class="control-group">
+                        <label for="lang"><i class="fa-solid fa-language"></i> Idioma</label>
+                        <select id="lang">
+                            <option value="en">Inglês (Global)</option>
+                            <option value="pt">Português (BR)</option>
+                        </select>
+                    </div>
+
+                    <div class="control-group">
+                        <label><i class="fa-solid fa-hashtag"></i> Extras</label>
+                        <label class="checkbox-group">
+                            <input type="checkbox" id="use-numbers"> Usar Números
+                        </label>
+                        <label class="checkbox-group">
+                            <input type="checkbox" id="use-symbols"> Usar Símbolos (xX..Xx)
+                        </label>
+                    </div>
+                </div>
+
+                <button class="generate-btn" onclick="generateNick()">
+                    <i class="fa-solid fa-bolt"></i> Gerar Nick
+                </button>
+            </div>
+        </section>
+
+        <section id="sobre">
+            <h2 style="color: white; margin-bottom: 20px;">Sobre o Projeto</h2>
+            <div class="info-card">
+                <p>O <strong>Nick Generator</strong> foi criado para ajudar jogadores a criarem identidades únicas para FPS e RPG.</p>
+                <br>
+                <p><i class="fa-solid fa-check" style="color: var(--primary)"></i> Algoritmo randômico avançado.</p>
+                <p><i class="fa-solid fa-check" style="color: var(--primary)"></i> Focado na cultura gamer.</p>
+    </main>
+          
+    <footer>
+        <p>&copy; 2026 Nick Generator. GG WP. </p>
+        <p>Developer Victor Sucupira</p>
+    </footer>
+
+    <div id="toast">Nick copiado!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
